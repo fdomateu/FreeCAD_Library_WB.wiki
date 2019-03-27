@@ -1,1 +1,1 @@
-1
+This is a software development project aimed to implement a Library for FreeCAD.
