@@ -18,6 +18,8 @@ The user should be able to configure, at least, two things:
 
 ## PopUp Window (Optional)
 
+The philosophy from FreeCAD is working with Task panels. Even so, think on the possibility to design the workbench in a way that the user would be able to choose between working with task panels or PopUp windows should be considered. This feature would maximize the customization possibilities from FreeCAD.    
+
 ![image_3](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/ISO_7092_PopUp_Window.PNG)
 
 ## Toolbar
