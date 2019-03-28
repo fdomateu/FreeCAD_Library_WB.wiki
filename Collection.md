@@ -6,6 +6,8 @@ The Library collection can have an structure fix, pre-defined by the workbench o
 
 ### Collection with defined structure
 
+FreeCAD has a pre-defined collection tree in the workbench core. All standard parts will be storage at a common folder and the standard part information classes defined at the files will be derived from other internal class, Inheritance. FreeCAD will created the collection tree searching the children classes and not according any folder structure.   
+
 ### Collection with customized structure
 
 The collection is a group of folders which can contain:
