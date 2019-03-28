@@ -12,6 +12,7 @@ This is the wiki from the creation of a common library workbench for FreeCAD
 ### Developer hub
 
 - [Concepts](Concepts)
+- [Interface](Interface)
 
 ### Release Notes
 
