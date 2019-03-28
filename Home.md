@@ -13,6 +13,7 @@ This is the wiki from the creation of a common library workbench for FreeCAD
 
 - [Standard part object](Standard_Part)
 - [Interface](Interface)
+- [Standard Part File](Standard_Part_File)
 
 ### Release Notes
 
