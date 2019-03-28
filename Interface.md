@@ -14,6 +14,18 @@ The user should be able to configure, at least, two things:
 
 ## Task panels
 
+### Initial task panel
+
+As [PartDesign Workbench](https://www.freecadweb.org/wiki/PartDesign_Workbench), The Library workbench should have an initial task panel with the commands:
+- Create Standard part.
+- Create standard assembly.
+
+### Task panel when Standard Part or Body is selected
+
+When a Standard Part or [Body](https://www.freecadweb.org/wiki/PartDesign_Body) is selected at the [FreeCAD document tree](https://www.freecadweb.org/wiki/Document_structure), the task panels should be the same as the [PartDesign Workbench](https://www.freecadweb.org/wiki/PartDesign_Workbench) when a [Body](https://www.freecadweb.org/wiki/PartDesign_Body) is selected.
+
+### Task panels for standard part creation
+
 ![image_2](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/library_task_panel.png)
 
 ## PopUp Window (Optional)
