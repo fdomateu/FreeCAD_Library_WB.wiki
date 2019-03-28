@@ -15,4 +15,4 @@ This is the wiki from the FreeCAD library workbench
 
 ### Release Notes
 
-- 0.1 - Initial preview release 
+- [0.1](https://github.com/fdomateu/FreeCAD_Library_WB/wiki/Release-Notes-0.1) - Initial preview release 
