@@ -1,8 +1,18 @@
-Welcome to the FreeCAD_Library_WB wiki!
+# FreeCAD Library Workbench
 
-* [Purpose](Purpose)
+## About this Wiki
+This is the wiki from the FreeCAD library workbench  
 
-* [Concepts](Concepts)
+### Overview
 
-* Release Notes
-  - 0.1 - Initial preview release 
+- [Purpose](Purpose)
+
+### User hub
+
+### User hub
+
+- [Concepts](Concepts)
+
+### Release Notes
+
+- 0.1 - Initial preview release 
