@@ -12,6 +12,7 @@ This is the wiki from the creation of a common library workbench for FreeCAD
 ### Developer hub
 
 - [Standard part object](Standard_Part)
+- [Library collection structure](Collection)
 - [Interface](Interface)
 - [Standard Part File](Standard_Part_File)
 
