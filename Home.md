@@ -1,7 +1,7 @@
 # FreeCAD Library Workbench
 
 ## About this Wiki
-This is the wiki from the FreeCAD library workbench  
+This is the wiki from the creation of a common library workbench for FreeCAD 
 
 ### Overview
 
