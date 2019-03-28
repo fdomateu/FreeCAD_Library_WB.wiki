@@ -9,7 +9,7 @@ This is the wiki from the FreeCAD library workbench
 
 ### User hub
 
-### User hub
+### Developer hub
 
 - [Concepts](Concepts)
 
