@@ -2,7 +2,7 @@
 
 ## Preferences
 
-The user should be able to configure, at least, two thinks:
+The user should be able to configure, at least, two things:
 1. The collection directory.
     - Today the construction design teams are using a "working space" which is at a server. To start, developing a workbench which can choose a local directory or a directory from a local server should be the goal. The library workbench should allow that each project can have a different reduced collection of parts to avoid problems as two designers using different standards, a common problem nowadays.
     - Use a default collection integrated in the Library Workbench should also be allowed as alternative.
