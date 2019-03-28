@@ -26,6 +26,11 @@ When a Standard Part or [Body](https://www.freecadweb.org/wiki/PartDesign_Body) 
 
 ### Task panels for standard part creation
 
+Once the action **Create Standard part** has been selected the task panel should provide:
+- Tree widget to choose the collection family of the desired standard part
+- Widget to select the desired standard part, the dimensions/type, the material, the refine level of the geometry, etc.
+- The "encapsulate" widget to choose if the standard part has to be created in a new [FreeCAD document](https://www.freecadweb.org/wiki/Document_structure), CAD mechanical, or in the currect [FreeCAD document](https://www.freecadweb.org/wiki/Document_structure), BIM model .
+
 ![image_2](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/library_task_panel.png)
 
 ## PopUp Window (Optional)
