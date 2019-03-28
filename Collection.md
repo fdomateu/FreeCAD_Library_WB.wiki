@@ -2,6 +2,23 @@
 
 ## Library collection
 
+The Library collection can have an structure fix, pre-defined by the workbench or a customized structure. 
+
+### Collection with defined structure
+
+### Collection with customized structure
+
+The collection is a group of folders which can contain:
+
+- Family of standard parts (Screws, Washers, Nuts, Profiles, Bearings, etc.)
+- Standard part conformed by a the script file and a complementary file which can be imported but is not native from freeCAD (STEP, SAT, IFC, etc.).
+
+FreeCAD should identify a family or subfamily folders as Python identify a function. The folder should have a initialization file which contains information as:
+
+- Family Name.
+- Parent Family.
+- Family icon for the task panel three / collection folder system PopUp window.
+
 ```
 Main collection directory
     |--Family 1 directory
@@ -23,3 +40,5 @@ Main collection directory
                  |--Standard part file
                  |--Standard part file
 ```
+
+The project [QElectroTech](https://qelectrotech.org/) is a good example of CAD tools with a collection of 2D elements (Standard parts).
