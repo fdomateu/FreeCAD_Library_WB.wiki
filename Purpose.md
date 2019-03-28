@@ -9,6 +9,7 @@ The FreeCAD library has to be oriented to BIM models and mechanical assemblies. 
 3. BOLTSFC Workbench
 4. Fasteners Workbench
 5. FreeCAD Parts repository
-6. Objects from Flamingo workbench
+6. Objects from [Flamingo](https://github.com/oddtopus/flamingo) workbench
+7. [OSe-Piping](https://github.com/rkrenzler/ose-piping-workbench) workbench
 
 
