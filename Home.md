@@ -11,7 +11,7 @@ This is the wiki from the creation of a common library workbench for FreeCAD
 
 ### Developer hub
 
-- [Concepts](Concepts)
+- [Standard part object](Standard_Part)
 - [Interface](Interface)
 
 ### Release Notes
