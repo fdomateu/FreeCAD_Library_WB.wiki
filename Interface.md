@@ -23,3 +23,15 @@ The philosophy from FreeCAD is working with Task panels. Even so, think on the p
 ![image_3](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/ISO_7092_PopUp_Window.PNG)
 
 ## Toolbar
+
+The toolbars which should be displayed when the Library workbench is activated are:
+- Library tools: 
+    - Create standard part
+    - Create standard Assembly
+- [PartDesign](https://www.freecadweb.org/wiki/PartDesign_Workbench) Tools:
+    - [Create sketch](https://www.freecadweb.org/wiki/PartDesign_NewSketch)
+    - [Edit sketch](https://www.freecadweb.org/wiki/Sketcher_EditSketch)
+    - [Map sketch to face](https://www.freecadweb.org/wiki/Sketcher_MapSketch)
+    - Additive tools
+    - Subtractive tools
+    - etc.
