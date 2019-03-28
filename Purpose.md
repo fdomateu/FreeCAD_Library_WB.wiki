@@ -9,6 +9,6 @@ The FreeCAD library has to be oriented to BIM models and mechanical assemblies. 
 3. [Fasteners](https://github.com/shaise/FreeCAD_FastenersWB) Workbench
 4. [FreeCAD Library](https://github.com/FreeCAD/FreeCAD-library) repository
 5. Objects from [Flamingo](https://github.com/oddtopus/flamingo) workbench
-6. [OSe-Piping](https://github.com/rkrenzler/ose-piping-workbench) workbench
+6. [OSE-Piping](https://github.com/rkrenzler/ose-piping-workbench) workbench
 
 
