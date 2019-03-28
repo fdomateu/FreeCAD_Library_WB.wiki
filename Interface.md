@@ -2,6 +2,14 @@
 
 ## Preferences
 
+The user should be able to configure, at least, two thinks:
+1. The collection directory.
+    - Today the construction design teams are using a "working space" which is at a server. To start, developing a workbench which can choose a local directory or a directory from a local server should be the goal. The library workbench should allow that each project can have a different reduced collection of parts to avoid problems as two designers using different standards, a common problem nowadays.
+    - Use a default collection integrated in the Library Workbench should also be allowed as alternative.
+2. The way how should be introduced the part to the model. 
+    - The Architects and engineers from the construction sector are working with BIM models where the assemblies are defined by building levels, MEP installations, etc. One BIM file has many different objects. The user should be able to introduce an standard part as today the [PartDesign Workbench](https://www.freecadweb.org/wiki/PartDesign_Workbench) creates the [Part](https://www.freecadweb.org/wiki/Std_Part/en) and [Body](https://www.freecadweb.org/wiki/PartDesign_Body) objects.  
+    - The mechanical engineers are working using a file for each part and assembly which are "linked".     
+
 ![image_1](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/library_preferences.png)
 
 ## Task panels
