@@ -8,7 +8,7 @@ The user should be able to configure, at least, two things:
     - Use a default collection integrated in the Library Workbench should also be allowed as alternative.
 2. The way how should be introduced the part to the model. 
     - The Architects and engineers from the construction sector are working with BIM models where the assemblies are defined by building levels, MEP installations, etc. One BIM file has many different objects. The user should be able to introduce an standard part as today the [PartDesign Workbench](https://www.freecadweb.org/wiki/PartDesign_Workbench) creates the [Part](https://www.freecadweb.org/wiki/Std_Part/en) and [Body](https://www.freecadweb.org/wiki/PartDesign_Body) objects.  
-    - The mechanical engineers are working using a file for each part and assembly which are "linked".     
+    - The mechanical engineers are working using a file for each individual part and assembly. The Library workbench should be able to create a [FreeCAD document](https://www.freecadweb.org/wiki/Document_structure) where the Standard part is created and generate a [Assembly link](https://github.com/realthunder/FreeCAD_assembly3/wiki/Concepts) in the active [Assembly](https://github.com/realthunder/FreeCAD_assembly3/wiki/Navigation) from the opened [FreeCAD document](https://www.freecadweb.org/wiki/Document_structure).
 
 ![image_1](https://github.com/fdomateu/FreeCAD_Library_WB/blob/master/Doc/images/library_preferences.png)
 
